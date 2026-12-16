@@ -1,0 +1,21 @@
+{
+  "name": "shivaixclaude",
+  "version": "1.0.0",
+  "description": "ShivAiXClaude - AI employee team for your business, powered by Claude",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.22.3",
+    "playwright": "1.63.0",
+    "zod": "^4.6.7"
+  },
+  "type": "module"
+}
